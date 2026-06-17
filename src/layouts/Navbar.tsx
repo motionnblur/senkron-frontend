@@ -55,7 +55,7 @@ export function Navbar() {
 
           {/* Nav Links (Desktop) */}
           <Stack direction="row" spacing={4} sx={{ display: { xs: 'none', md: 'flex' } }}>
-            {['Features', 'Integrations', 'Safety', 'Download'].map((item) => (
+            {['Features', 'Integrations', 'Safety'].map((item) => (
               <Typography
                 key={item}
                 variant="body2"
