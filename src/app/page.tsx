@@ -16,9 +16,9 @@ import {
   Divider,
 } from '@mui/material';
 import {
-  Bolt as BoltIcon,
-  Security as SecurityIcon,
-  Palette as PaletteIcon,
+  Chat as ChatIcon,
+  Forum as ForumIcon,
+  Headphones as VoiceIcon,
   AutoAwesome as AutoAwesomeIcon,
   ArrowForward as ArrowForwardIcon,
   GitHub as GitHubIcon,
@@ -104,7 +104,7 @@ export default function Home() {
 
             {/* Nav Links (Desktop) */}
             <Stack direction="row" spacing={4} sx={{ display: { xs: 'none', md: 'flex' } }}>
-              {['Features', 'Architecture', 'Documentation', 'About'].map((item) => (
+              {['Features', 'Integrations', 'Safety', 'Download'].map((item) => (
                 <Typography
                   key={item}
                   variant="body2"
@@ -133,10 +133,10 @@ export default function Home() {
                   '&:hover': { color: 'text.primary' },
                 }}
               >
-                Sign In
+                Login
               </Button>
               <Button variant="contained" color="primary" size="medium" endIcon={<ArrowForwardIcon />}>
-                Get Started
+                Open Senkron
               </Button>
               <IconButton color="inherit" sx={{ display: { xs: 'flex', md: 'none' } }}>
                 <MenuIcon />
@@ -165,9 +165,9 @@ export default function Home() {
                     border: '1px solid rgba(99, 102, 241, 0.2)',
                   }}
                 >
-                  <BoltIcon sx={{ color: 'primary.light', fontSize: 16 }} />
+                  <ChatIcon sx={{ color: 'primary.light', fontSize: 16 }} />
                   <Typography variant="caption" sx={{ color: 'primary.light', fontWeight: 600, letterSpacing: '0.05em' }}>
-                    NEXT.JS + MATERIAL UI IN ACTION
+                    YOUR NEW REAL-TIME HOME
                   </Typography>
                 </Box>
               </Box>
@@ -182,7 +182,7 @@ export default function Home() {
                   lineHeight: 1.1,
                 }}
               >
-                Unleash the Power of{' '}
+                Where Communities{' '}
                 <Box
                   component="span"
                   sx={{
@@ -191,7 +191,7 @@ export default function Home() {
                     WebkitTextFillColor: 'transparent',
                   }}
                 >
-                  Synchronization
+                  Connect & Sync
                 </Box>
               </Typography>
 
@@ -205,7 +205,7 @@ export default function Home() {
                   mx: { xs: 'auto', md: 0 },
                 }}
               >
-                Bootstrap premium, clean, and blazingly fast web applications with our pre-configured development stack. Designed with cutting-edge aesthetics and modular architecture.
+                Connect with your communities, teams, and friends. A blazingly fast, secure, and beautiful messaging experience built with organized text channels, voice hubs, and real-time synchronization.
               </Typography>
 
               {/* Buttons */}
@@ -218,7 +218,7 @@ export default function Home() {
                 }}
               >
                 <Button variant="contained" color="primary" size="large" sx={{ py: 1.5, px: 4 }}>
-                  Explore Templates
+                  Launch in Browser
                 </Button>
                 <Button
                   variant="outlined"
@@ -233,7 +233,7 @@ export default function Home() {
             </Stack>
           </Grid>
 
-          {/* Hero Visual Card */}
+          {/* Hero Visual Card (Mock Chat Preview) */}
           <Grid size={{ xs: 12, md: 5 }} sx={{ display: 'flex', justifyContent: 'center' }}>
             <Box
               sx={{
@@ -258,78 +258,57 @@ export default function Home() {
               }}
             >
               <Box>
+                {/* Header Mock */}
                 <Stack direction="row" sx={{ justifyContent: 'space-between', alignItems: 'center' }}>
-                  <Box sx={{ width: 12, height: 12, borderRadius: '50%', bgcolor: 'rgba(255,255,255,0.2)' }} />
+                  <Stack direction="row" spacing={1} sx={{ alignItems: 'center' }}>
+                    <Box sx={{ width: 8, height: 8, borderRadius: '50%', bgcolor: '#22c55e' }} />
+                    <Typography variant="caption" sx={{ color: 'text.secondary', fontWeight: 600 }}>
+                      # general-chat
+                    </Typography>
+                  </Stack>
                   <Typography variant="caption" sx={{ color: 'text.secondary', fontWeight: 600 }}>
-                    SENKRON FRONTEND
+                    SENKRON SPACE
                   </Typography>
                 </Stack>
 
-                <Box sx={{ mt: 4 }}>
-                  <Typography variant="h3" sx={{ fontSize: '1.5rem', mb: 1, fontWeight: 700 }}>
-                    Next-Gen Stack
-                  </Typography>
-                  <Typography variant="body2" sx={{ color: 'text.secondary' }}>
-                    Equipped with responsive design systems, full Server Components optimization, and automated styling caching pipelines.
-                  </Typography>
+                {/* Message Mock List */}
+                <Box sx={{ mt: 3 }}>
+                  <Stack spacing={2}>
+                    <Box>
+                      <Typography variant="caption" sx={{ color: 'primary.light', fontWeight: 700 }}>
+                        alex_dev
+                      </Typography>
+                      <Typography variant="body2" sx={{ color: 'text.primary', mt: 0.5 }}>
+                        Hey team! Did we deploy the new low-latency voice channels? 🎧
+                      </Typography>
+                    </Box>
+                    <Box>
+                      <Typography variant="caption" sx={{ color: 'secondary.light', fontWeight: 700 }}>
+                        sarah_design
+                      </Typography>
+                      <Typography variant="body2" sx={{ color: 'text.primary', mt: 0.5 }}>
+                        Yes! Just tested it. The audio streaming has virtually zero delay. The UI feels super smooth.
+                      </Typography>
+                    </Box>
+                  </Stack>
                 </Box>
               </Box>
 
+              {/* Input Mock */}
               <Box>
                 <Divider sx={{ my: 2, borderColor: 'rgba(255, 255, 255, 0.08)' }} />
-                <Stack direction="row" sx={{ justifyContent: 'space-between', alignItems: 'center' }}>
-                  <Stack direction="row" spacing={1}>
-                    <Box
-                      sx={{
-                        width: 24,
-                        height: 24,
-                        borderRadius: '50%',
-                        bgcolor: 'primary.main',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        fontSize: 12,
-                        fontWeight: 'bold',
-                      }}
-                    >
-                      N
-                    </Box>
-                    <Box
-                      sx={{
-                        width: 24,
-                        height: 24,
-                        borderRadius: '50%',
-                        bgcolor: 'secondary.main',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        fontSize: 12,
-                        fontWeight: 'bold',
-                      }}
-                    >
-                      M
-                    </Box>
-                    <Box
-                      sx={{
-                        width: 24,
-                        height: 24,
-                        borderRadius: '50%',
-                        bgcolor: 'background.default',
-                        border: '1px solid rgba(255,255,255,0.2)',
-                        display: 'flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        fontSize: 12,
-                        fontWeight: 'bold',
-                      }}
-                    >
-                      T
-                    </Box>
-                  </Stack>
-                  <Typography variant="caption" sx={{ color: 'primary.light', fontWeight: 700 }}>
-                    READY TO BUILD
+                <Box
+                  sx={{
+                    bgcolor: 'rgba(0,0,0,0.2)',
+                    borderRadius: 2,
+                    p: 1.5,
+                    border: '1px solid rgba(255,255,255,0.05)',
+                  }}
+                >
+                  <Typography variant="body2" sx={{ color: 'text.secondary' }}>
+                    Message # general-chat...
                   </Typography>
-                </Stack>
+                </Box>
               </Box>
             </Box>
           </Grid>
@@ -340,29 +319,29 @@ export default function Home() {
       <Container maxWidth="lg" sx={{ zIndex: 1, pb: 12 }}>
         <Stack spacing={2} sx={{ mb: 8, textAlign: 'center', alignItems: 'center' }}>
           <Typography variant="h2" sx={{ fontSize: { xs: '2rem', md: '2.5rem' } }}>
-            Engineered for Excellence
+            Built for Real-Time Conversations
           </Typography>
           <Typography variant="body1" sx={{ maxWidth: 600 }}>
-            Discover the core advantages of building with a modern component library integrated natively with Next.js App Router.
+            Experience rich interactions with a modern feature set designed from the ground up for seamless communication.
           </Typography>
         </Stack>
 
         <Grid container spacing={4}>
           {[
             {
-              icon: <BoltIcon sx={{ fontSize: 32, color: '#6366f1' }} />,
-              title: 'Lightning Fast Rendering',
-              desc: 'Leverage Next.js App Router static and dynamic rendering with built-in Emotion styling server cache optimization.',
+              icon: <ForumIcon sx={{ fontSize: 32, color: '#6366f1' }} />,
+              title: 'Organized Channels',
+              desc: 'Keep your topics separated with custom text threads. Categorize by team, project, or general discussion.',
             },
             {
-              icon: <PaletteIcon sx={{ fontSize: 32, color: '#f43f5e' }} />,
-              title: 'Material UI Architecture',
-              desc: 'Utilize thousands of production-ready components built using Google Material Design, fully custom-themed.',
+              icon: <VoiceIcon sx={{ fontSize: 32, color: '#f43f5e' }} />,
+              title: 'Low-Latency Voice Rooms',
+              desc: 'Hop in and out of voice channels seamlessly. Talk, screen-share, or hang out without lag.',
             },
             {
-              icon: <SecurityIcon sx={{ fontSize: 32, color: '#38bdf8' }} />,
-              title: 'TypeScript Native',
-              desc: 'Enjoy complete type safety across templates, component props, styling hooks, and state management.',
+              icon: <ChatIcon sx={{ fontSize: 32, color: '#38bdf8' }} />,
+              title: 'Rich Media & Markdown',
+              desc: 'Share code blocks, embed files, react with custom emojis, and express yourself in rich markdown formats.',
             },
           ].map((feat, idx) => (
             <Grid size={{ xs: 12, md: 4 }} key={idx}>
