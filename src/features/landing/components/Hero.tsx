@@ -3,6 +3,7 @@
 import React from 'react';
 import { Container, Grid, Stack, Box, Typography, Button } from '@mui/material';
 import { Chat as ChatIcon, GitHub as GitHubIcon } from '@mui/icons-material';
+import Link from 'next/link';
 import { HeroVisual } from './HeroVisual';
 
 export function Hero() {
@@ -77,7 +78,7 @@ export function Hero() {
                 justifyContent: { xs: 'center', md: 'flex-start' },
               }}
             >
-              <Button variant="contained" color="primary" size="large" sx={{ py: 1.5, px: 4 }}>
+              <Button component={Link} href="/app" variant="contained" color="primary" size="large" sx={{ py: 1.5, px: 4 }}>
                 Launch in Browser
               </Button>
               <Button

@@ -16,6 +16,7 @@ import {
   ArrowForward as ArrowForwardIcon,
   Menu as MenuIcon,
 } from '@mui/icons-material';
+import Link from 'next/link';
 
 export function Navbar() {
   return (
@@ -75,6 +76,8 @@ export function Navbar() {
           {/* CTA / Actions */}
           <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
             <Button
+              component={Link}
+              href="/login"
               variant="text"
               color="inherit"
               size="small"
@@ -86,7 +89,7 @@ export function Navbar() {
             >
               Login
             </Button>
-            <Button variant="contained" color="primary" size="medium" endIcon={<ArrowForwardIcon />}>
+            <Button component={Link} href="/app" variant="contained" color="primary" size="medium" endIcon={<ArrowForwardIcon />}>
               Open Senkron
             </Button>
             <IconButton color="inherit" sx={{ display: { xs: 'flex', md: 'none' } }}>
