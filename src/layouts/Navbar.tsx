@@ -16,9 +16,12 @@ import {
   ArrowForward as ArrowForwardIcon,
   Menu as MenuIcon,
 } from '@mui/icons-material';
+import { useAuth } from '@/features/auth';
 import Link from 'next/link';
 
 export function Navbar() {
+  const { user } = useAuth();
+
   return (
     <AppBar position="sticky" color="transparent" elevation={0} sx={{ zIndex: 10 }}>
       <Container maxWidth="lg">
@@ -75,20 +78,22 @@ export function Navbar() {
 
           {/* CTA / Actions */}
           <Stack direction="row" spacing={2} sx={{ alignItems: 'center' }}>
-            <Button
-              component={Link}
-              href="/login"
-              variant="text"
-              color="inherit"
-              size="small"
-              sx={{
-                display: { xs: 'none', sm: 'inline-flex' },
-                color: 'text.secondary',
-                '&:hover': { color: 'text.primary' },
-              }}
-            >
-              Login
-            </Button>
+            {!user && (
+              <Button
+                component="a"
+                href="http://localhost:8080/oauth2/authorization/google"
+                variant="text"
+                color="inherit"
+                size="small"
+                sx={{
+                  display: { xs: 'none', sm: 'inline-flex' },
+                  color: 'text.secondary',
+                  '&:hover': { color: 'text.primary' },
+                }}
+              >
+                Login
+              </Button>
+            )}
             <Button component={Link} href="/app" variant="contained" color="primary" size="medium" endIcon={<ArrowForwardIcon />}>
               Open Senkron
             </Button>
