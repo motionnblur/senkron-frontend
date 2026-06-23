@@ -64,9 +64,11 @@ export function MessageInput({ onSendMessage }: MessageInputProps) {
           value={content}
           onChange={(e) => setContent(e.target.value)}
           onKeyDown={handleKeyDown}
-          InputProps={{
-            disableUnderline: true,
-            sx: { px: 1, py: 0.5 }
+          slotProps={{
+            input: {
+              disableUnderline: true,
+              sx: { px: 1, py: 0.5 }
+            }
           }}
         />
         <IconButton 
